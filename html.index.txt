@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vimal Portfolio</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        scroll-behavior: smooth;
+        background: #0f172a;
+        color: white;
+    }
+
+    header {
+        background: #020617;
+        padding: 15px;
+        position: sticky;
+        top: 0;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: cyan;
+    }
+
+    section {
+        padding: 50px;
+        text-align: center;
+    }
+
+    .hero {
+        background: linear-gradient(to right, #06b6d4, #3b82f6);
+        color: white;
+        padding: 80px 20px;
+    }
+
+    .card {
+        background: #1e293b;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 15px;
+        width: 80%;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    img {
+        width: 150px;
+        border-radius: 50%;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: cyan;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: lime;
+    }
+
+    input, textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 10px;
+        border: none;
+    }
+
+    footer {
+        background: black;
+        padding: 10px;
+        text-align: center;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>Vimal Raj Portfolio</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <h1>Hi, I'm Vimal 👋</h1>
+    <p>Frontend Developer</p>
+    <button onclick="showMessage()">Click Me</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>I am learning web development and building modern websites.</p>
+        <img src="https://via.placeholder.com/150">
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+        <p>HTML, CSS, JavaScript</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+        <form onsubmit="return submitForm()">
+            <input type="text" id="name" placeholder="Your Name"><br>
+            <input type="email" id="email" placeholder="Your Email"><br>
+            <textarea id="msg" placeholder="Message"></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Vimal Raj</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Welcome to my portfolio 🚀");
+    }
+
+    function submitForm() {
+        let name = document.getElementById("name").value;
+        if(name === "") {
+            alert("Please enter your name");
+            return false;
+        }
+        alert("Form submitted successfully ✅");
+        return false;
+    }
+</script>
+
+</body>
+</html>
